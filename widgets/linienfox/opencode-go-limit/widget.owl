@@ -1,8 +1,8 @@
-widget "OpenCodeWidgetByLinien" {
+widget "OpenCode Go Limit" {
   meta {
     owl: 19
     description: "OpenCode Go account usage: 5-hour, weekly and monthly bars with the percentages Go reports and the time until each resets. Tap for each model's monthly limit."
-    version: "3.7"
+    version: "3.8"
     license: "MIT"
     category: "dev"
   }
@@ -285,4 +285,5 @@ widget "OpenCodeWidgetByLinien" {
     }
   }
 }
+
 
